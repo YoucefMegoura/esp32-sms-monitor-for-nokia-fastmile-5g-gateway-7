@@ -20,7 +20,16 @@
     </configurations>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="4db7b4a0-0a20-43a4-a642-9caa090f2400" name="Changes" comment="" />
+    <list default="true" id="4db7b4a0-0a20-43a4-a642-9caa090f2400" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/include/config.h" beforeDir="false" afterPath="$PROJECT_DIR$/include/config.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/include/logger.h" beforeDir="false" afterPath="$PROJECT_DIR$/include/logger.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/include/routerAuth.h" beforeDir="false" afterPath="$PROJECT_DIR$/include/routerAuth.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/include/smsMonitor.h" beforeDir="false" afterPath="$PROJECT_DIR$/include/smsMonitor.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/include/wifiManager.h" beforeDir="false" afterPath="$PROJECT_DIR$/include/wifiManager.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/main.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/routerAuth.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/routerAuth.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/smsMonitor.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/src/smsMonitor.cpp" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -55,12 +64,19 @@
       <ProjectState />
     </projectState>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
   <component name="HighlightingSettingsPerFile">
     <setting file="mock:///AIAssistantSnippet." root0="SKIP_HIGHLIGHTING" />
     <setting file="mock:///AIAssistantSnippet." root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock:///AIAssistantSnippet." root0="SKIP_HIGHLIGHTING" />
     <setting file="mock:///AIAssistantSnippet.." root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/U6F/Documents/PlatformIO/Projects/Router/include/config.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/U6F/Documents/PlatformIO/Projects/Router/include/logger.h" root0="SKIP_HIGHLIGHTING" />
     <setting file="mock://C:/Users/U6F/Documents/PlatformIO/Projects/Router/include/routerAuth.h" root0="SKIP_HIGHLIGHTING" />
     <setting file="mock://C:/Users/U6F/Documents/PlatformIO/Projects/Router/include/routerAuth.h" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/U6F/Documents/PlatformIO/Projects/Router/src/main.cpp" root0="SKIP_HIGHLIGHTING" />
     <setting file="mock://C:/Users/U6F/Documents/PlatformIO/Projects/Router/src/routerAuth.cpp" root0="SKIP_HIGHLIGHTING" />
     <setting file="mock://C:/Users/U6F/Documents/PlatformIO/Projects/Router/src/routerAuth.cpp" root0="SKIP_HIGHLIGHTING" />
     <setting file="mock://C:/Users/U6F/Documents/PlatformIO/Projects/Router/src/routerAuth.cpp" root0="SKIP_HIGHLIGHTING" />
@@ -116,12 +132,14 @@
     "PlatformIO.PlatformIO.executor": "Debug",
     "RunOnceActivity.RadMigrateCodeStyle": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.cidr.known.project.marker": "true",
     "RunOnceActivity.readMode.enableVisualFormatting": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
     "last_opened_file_path": "C:/Users/U6F/Documents/PlatformIO/Projects/Router",
@@ -155,7 +173,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1765269996086</updated>
-      <workItem from="1765269998238" duration="4203000" />
+      <workItem from="1765269998238" duration="12508000" />
     </task>
     <servers />
   </component>

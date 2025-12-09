@@ -14,25 +14,26 @@ struct SMS {
 };
 
 class SmsMonitor {
-private:
   AuthCredentials* auth;
   unsigned long lastCheck;
   unsigned long checkInterval;
   bool isRunning;
-  
+  int consecutiveErrors;
+  static const int MAX_ERRORS_BEFORE_REBOOT = 3;
+
 public:
   SmsMonitor(AuthCredentials* authPtr, unsigned long interval = 20000);
-  
+
   void begin();
   void stop();
   void update();
-  void setSms(JsonArray& smsArray);
-  
+
 private:
+  void handleSmsResponse(const String& response);
+  void handle500Error(const String& response);
   void processUnreadSms(JsonArray& smsArray);
   void markSmsAsRead(const String& smsId);
-  void sendDiscordNotification(const SMS& sms);
-  void sendNtfyNotification(const SMS& sms);
+  static void sendNtfyNotification(const SMS& sms);
 };
 
 #endif
